@@ -1,0 +1,30 @@
+# Runtime data & secrets
+data/
+data-*/
+backend/data/
+backend/target/
+logs-*.txt
+*.log
+.m2repo/
+.npm-cache/
+maven-settings-test.xml
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local tooling
+*.tmp
+
+# Docs
+*.png
