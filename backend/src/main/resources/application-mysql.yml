@@ -1,0 +1,21 @@
+# Production-style profile: MySQL 8 is the single source of truth.
+# Usage: java -jar release/icla.jar --spring.profiles.active=mysql
+#        (or environment variables ICLA_DB_URL / ICLA_DB_USER / ICLA_DB_PASSWORD)
+spring:
+  flyway:
+    # Production profile: schema only; never seed demo accounts or content.
+    locations: classpath:db/migration
+  datasource:
+    url: ${ICLA_DB_URL:jdbc:mysql://127.0.0.1:3306/icla?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC&useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true}
+    username: ${ICLA_DB_USER:icla}
+    password: ${ICLA_DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 16
+      minimum-idle: 3
+      connection-timeout: 5000
+
+icla:
+  cookie-secure: ${ICLA_COOKIE_SECURE:true}
+  demo:
+    enabled: false

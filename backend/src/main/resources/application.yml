@@ -1,0 +1,113 @@
+spring:
+  application:
+    name: icla
+  datasource:
+    url: jdbc:h2:file:${ICLA_DATA_DIR:./data}/icla;MODE=MySQL;DATABASE_TO_LOWER=TRUE;CASE_INSENSITIVE_IDENTIFIERS=TRUE;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+    hikari:
+      maximum-pool-size: 12
+      minimum-idle: 2
+      connection-timeout: 5000
+  flyway:
+    enabled: true
+    # Local/demo mode also applies the generated V3 demo seed. The mysql profile overrides this
+    # to the production schema only (see application-mysql.yml).
+    locations: classpath:db/migration,classpath:db/demo
+    validate-on-migrate: true
+    baseline-on-migrate: false
+  servlet:
+    multipart:
+      max-file-size: 55MB
+      max-request-size: 60MB
+      enabled: true
+  mvc:
+    throw-exception-if-no-handler-found: true
+  web:
+    resources:
+      add-mappings: true
+  jackson:
+    default-property-inclusion: always
+    time-zone: UTC
+    deserialization:
+      fail-on-unknown-properties: true
+  main:
+    banner-mode: "off"
+
+server:
+  address: ${ICLA_BIND:127.0.0.1}
+  # 8090: avoid the common 8080 default, which may already be occupied by local services.
+  port: ${ICLA_PORT:8090}
+  error:
+    include-message: never
+    include-stacktrace: never
+    whitelabel:
+      enabled: false
+  tomcat:
+    max-swallow-size: -1
+    max-http-form-post-size: 60MB
+  compression:
+    enabled: true
+    mime-types: application/json,text/html,text/css,application/javascript,image/svg+xml
+    min-response-size: 1024
+
+icla:
+  data-dir: ${ICLA_DATA_DIR:./data}
+  cookie-secure: ${ICLA_COOKIE_SECURE:false}
+  allowed-origins: ${ICLA_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173,http://localhost:8090,http://127.0.0.1:8090}
+  jwt:
+    issuer: icla
+    audience: icla-web
+    access-ttl-seconds: 900
+    refresh-ttl-days: 7
+  security:
+    hmac-secret: ${ICLA_HMAC_SECRET:icla-local-development-hmac-secret-change-in-production}
+    refresh-grace-seconds: 30
+  upload:
+    max-bytes: 52428800
+    max-pages: 200
+    max-chars: 2000000
+    max-chunks: 20000
+    target-chunk-chars: 520
+    max-chunk-chars: 800
+    limit-per-hour: ${ICLA_UPLOAD_LIMIT_PER_HOUR:20}
+  retrieval:
+    dense-top-k: 30
+    keyword-top-k: 30
+    rrf-k: 60
+    dense-min-similarity: 0.16
+    keyword-relative-floor: 0.30
+    max-results: 100
+    max-evidence: 8
+    max-evidence-chars: 6000
+    max-subqueries: 3
+    snippet-chars: 240
+    vector-enabled: true
+    keyword-enabled: true
+    qa-keyword-only-degradation-enabled: false
+  ai:
+    mode: ${ICLA_AI_MODE:local}
+    chat-enabled: ${ICLA_CHAT_ENABLED:false}
+    chat-base-url: ${ICLA_CHAT_BASE_URL:}
+    chat-model: ${ICLA_CHAT_MODEL:local-extractive}
+    chat-api-key: ${ICLA_CHAT_API_KEY:}
+    chat-timeout-ms: 20000
+    total-budget-seconds: 60
+    prompt-version: icla-p0-v1
+    stream-chunk-chars: 22
+    stream-delay-ms: 30
+    stage-delay-ms: 160
+  demo:
+    enabled: ${ICLA_DEMO_ENABLED:true}
+    password: ${ICLA_DEMO_PASSWORD:Study123!}
+
+logging:
+  level:
+    root: INFO
+    cn.icla: INFO
+    org.flywaydb: INFO
+    org.springframework.jdbc: WARN
+    org.apache.pdfbox: ERROR
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
