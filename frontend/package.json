@@ -1,0 +1,31 @@
+{
+  "name": "icla-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ICLA 面向课程学习的智能回答与知识检索系统 · 前端",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:only": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "axios": "^1.13.4",
+    "element-plus": "^2.14.9",
+    "lucide-vue-next": "^0.544.0",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.45",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "playwright-core": "^1.66.1",
+    "sass": "^1.97.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.8",
+    "vue-tsc": "^3.1.1"
+  }
+}
