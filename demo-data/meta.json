@@ -1,0 +1,321 @@
+{
+  "demoPassword": "Study123!",
+  "users": [
+    {
+      "username": "admin",
+      "displayName": "平台管理员",
+      "role": "ADMIN"
+    },
+    {
+      "username": "teacher",
+      "displayName": "陈知远",
+      "role": "TEACHER"
+    },
+    {
+      "username": "teacher2",
+      "displayName": "李思齐",
+      "role": "TEACHER"
+    },
+    {
+      "username": "student",
+      "displayName": "林同学",
+      "role": "STUDENT"
+    },
+    {
+      "username": "student2",
+      "displayName": "周同学",
+      "role": "STUDENT"
+    }
+  ],
+  "courses": [
+    {
+      "slug": "data-structures",
+      "name": "数据结构",
+      "description": "从线性表到图，分析典型操作的代价，练习为实际问题选择合适的数据结构。",
+      "teacher": "teacher",
+      "members": [
+        "student",
+        "student2"
+      ],
+      "knowledgeBases": [
+        {
+          "name": "课程讲义",
+          "docs": [
+            {
+              "title": "线性表与受限操作",
+              "file": "线性表与受限操作.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "排序算法与复杂度",
+              "file": "排序算法与复杂度.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "树结构与查找",
+              "file": "树结构与查找.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "图的遍历与路径",
+              "file": "图的遍历与路径.md",
+              "locator": "上课讲义"
+            }
+          ]
+        },
+        {
+          "name": "考核与复习",
+          "docs": [
+            {
+              "title": "图算法补充讲义",
+              "file": "图算法补充讲义.md",
+              "locator": "考核与复习",
+              "draft": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "operating-systems",
+      "name": "操作系统",
+      "description": "结合程序运行、并发调度和内存访问，理解系统如何管理资源。",
+      "teacher": "teacher",
+      "members": [
+        "student",
+        "student2"
+      ],
+      "knowledgeBases": [
+        {
+          "name": "课程讲义",
+          "docs": [
+            {
+              "title": "进程与线程",
+              "file": "进程与线程.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "处理机调度与同步",
+              "file": "处理机调度与同步.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "死锁与资源分配",
+              "file": "死锁与资源分配.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "虚拟内存与文件管理",
+              "file": "虚拟内存与文件管理.md",
+              "locator": "上课讲义"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "computer-networks",
+      "name": "计算机网络",
+      "description": "沿一条报文的传输路径，学习分层协议、可靠传输、寻址和应用层服务。",
+      "teacher": "teacher",
+      "members": [
+        "student"
+      ],
+      "knowledgeBases": [
+        {
+          "name": "课程讲义",
+          "docs": [
+            {
+              "title": "传输层与连接管理",
+              "file": "传输层与连接管理.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "可靠传输与拥塞控制",
+              "file": "可靠传输与拥塞控制.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "网络分层与寻址",
+              "file": "网络分层与寻址.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "应用层协议",
+              "file": "应用层协议.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "网络课程学习指南",
+              "file": "网络课程学习指南.md",
+              "locator": "课程讲义"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "database-principles",
+      "name": "数据库原理",
+      "description": "从关系模式与 SQL 查询入手，理解规范化、索引、事务和并发一致性。",
+      "teacher": "teacher",
+      "members": [
+        "student"
+      ],
+      "knowledgeBases": [
+        {
+          "name": "课程讲义",
+          "docs": [
+            {
+              "title": "关系模型与规范化",
+              "file": "关系模型与规范化.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "SQL 查询与连接",
+              "file": "SQL 查询与连接.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "索引结构与查询代价",
+              "file": "索引结构与查询代价.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "事务与并发控制",
+              "file": "事务与并发控制.md",
+              "locator": "上课讲义"
+            }
+          ]
+        },
+        {
+          "name": "考核与复习",
+          "docs": [
+            {
+              "title": "课程考核办法",
+              "file": "课程考核办法.md",
+              "locator": "考核与复习"
+            },
+            {
+              "title": "期末复习清单",
+              "file": "期末复习清单.md",
+              "locator": "考核与复习"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "software-engineering",
+      "name": "软件工程",
+      "description": "用课程项目中的实例串联需求、设计、测试、版本管理与迭代交付。",
+      "teacher": "teacher",
+      "members": [
+        "student"
+      ],
+      "knowledgeBases": [
+        {
+          "name": "课程讲义",
+          "docs": [
+            {
+              "title": "需求分析与建模",
+              "file": "需求分析与建模.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "架构设计与模块边界",
+              "file": "架构设计与模块边界.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "软件测试方法",
+              "file": "软件测试方法.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "开发过程与交付",
+              "file": "开发过程与交付.md",
+              "locator": "上课讲义"
+            }
+          ]
+        },
+        {
+          "name": "考核与复习",
+          "docs": [
+            {
+              "title": "课程考核办法（2025 秋季）",
+              "file": "课程考核办法（2025 秋季）.md",
+              "locator": "考核与复习"
+            },
+            {
+              "title": "实验教学补充说明",
+              "file": "实验教学补充说明.md",
+              "locator": "考核与复习"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "advanced-mathematics",
+      "name": "高等数学",
+      "description": "由函数极限走向微积分，用图形直觉、计算步骤和反例把握核心概念。",
+      "teacher": "teacher",
+      "members": [
+        "student"
+      ],
+      "knowledgeBases": [
+        {
+          "name": "课程讲义",
+          "docs": [
+            {
+              "title": "函数极限与连续性",
+              "file": "函数极限与连续性.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "导数与微分",
+              "file": "导数与微分.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "导数的应用",
+              "file": "导数的应用.md",
+              "locator": "上课讲义"
+            },
+            {
+              "title": "一元函数积分",
+              "file": "一元函数积分.md",
+              "locator": "上课讲义"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intro-ai",
+      "name": "人工智能导论",
+      "description": "从人工智能的基本概念出发，了解机器学习、监督与无监督学习以及模型评估的基础方法。",
+      "teacher": "teacher2",
+      "members": [],
+      "inviteCode": "A726-7KQ2-9M4P",
+      "knowledgeBases": [
+        {
+          "name": "课程导论",
+          "docs": [
+            {
+              "title": "人工智能导论",
+              "file": "人工智能导论.md",
+              "locator": "课程导论"
+            },
+            {
+              "title": "机器学习基础",
+              "file": "机器学习基础.md",
+              "locator": "课程导论"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

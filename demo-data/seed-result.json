@@ -1,0 +1,600 @@
+{
+  "generatedAt": "2026-12-25T12:16:08.130Z",
+  "baseUrl": "http://127.0.0.1:18080",
+  "accounts": {
+    "admin": {
+      "username": "admin",
+      "password": "Study123!"
+    },
+    "teacher": {
+      "username": "teacher",
+      "password": "Study123!"
+    },
+    "teacher2": {
+      "username": "teacher2",
+      "password": "Study123!"
+    },
+    "student": {
+      "username": "student",
+      "password": "Study123!"
+    },
+    "student2": {
+      "username": "student2",
+      "password": "Study123!"
+    }
+  },
+  "courses": [
+    {
+      "name": "数据结构",
+      "id": "01a2ad21-1c24-7e8f-a1f7-dd1d352bdfd1",
+      "knowledgeBases": [
+        {
+          "id": "01a2ad21-1c3c-742d-b0f5-e02af300aef0",
+          "name": "课程讲义"
+        },
+        {
+          "id": "01a2ad21-21c6-7c55-ad74-8acde360e8f8",
+          "name": "考核与复习"
+        }
+      ]
+    },
+    {
+      "name": "操作系统",
+      "id": "01a2ad21-2356-79e5-b6f9-f2589aee0768",
+      "knowledgeBases": [
+        {
+          "id": "01a2ad21-2360-7429-9268-1fe60889bc7f",
+          "name": "课程讲义"
+        }
+      ]
+    },
+    {
+      "name": "计算机网络",
+      "id": "01a2ad21-27c4-7d6a-b10b-bf7edbcfe885",
+      "knowledgeBases": [
+        {
+          "id": "01a2ad21-27cf-727f-9002-5b418b9fcd5e",
+          "name": "课程讲义"
+        }
+      ]
+    },
+    {
+      "name": "数据库原理",
+      "id": "01a2ad21-2c4f-7210-99c0-407383c90c4b",
+      "knowledgeBases": [
+        {
+          "id": "01a2ad21-2c5b-7925-801d-7c6c69f68e11",
+          "name": "课程讲义"
+        },
+        {
+          "id": "01a2ad21-2e6d-78ea-a97f-03b21ced6238",
+          "name": "考核与复习"
+        }
+      ]
+    },
+    {
+      "name": "软件工程",
+      "id": "01a2ad21-3056-775c-a618-73717a8f64d1",
+      "knowledgeBases": [
+        {
+          "id": "01a2ad21-3065-7ed3-8486-1668de908899",
+          "name": "课程讲义"
+        },
+        {
+          "id": "01a2ad21-32a2-7fae-b392-555035d2e61b",
+          "name": "考核与复习"
+        }
+      ]
+    },
+    {
+      "name": "高等数学",
+      "id": "01a2ad21-3352-7628-8e11-14081f8157d1",
+      "knowledgeBases": [
+        {
+          "id": "01a2ad21-3363-7201-93b6-1e1d26f66dcc",
+          "name": "课程讲义"
+        }
+      ]
+    },
+    {
+      "name": "人工智能导论",
+      "id": "01a2ad21-358c-7838-8ce3-126926bb38ca",
+      "knowledgeBases": [
+        {
+          "id": "01a2ad21-35a2-774c-8d99-1db3ecb0b1b2",
+          "name": "课程导论"
+        }
+      ]
+    }
+  ],
+  "inviteCodes": {
+    "数据结构": "NTF2-H5X4-ED4F",
+    "操作系统": "XMTM-ZK42-W88Q",
+    "计算机网络": "7DBR-G8Q6-XEVR",
+    "数据库原理": "7DEG-K4HX-NS0V",
+    "软件工程": "12Q1-1ZVN-9ETG",
+    "高等数学": "5RTD-9J80-2CFA",
+    "人工智能导论": "JK25-QF02-J0V9"
+  },
+  "aiInviteCode": "JK25-QF02-J0V9",
+  "materials": [
+    {
+      "course": "数据结构",
+      "title": "线性表与受限操作",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-1c81-7d89-8bd7-dc88e2607007",
+      "versionId": "01a2ad21-1c81-7565-9ae1-851d3f0c8424",
+      "published": true
+    },
+    {
+      "course": "数据结构",
+      "title": "排序算法与复杂度",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-1ddd-77b6-af01-ba72f6bea636",
+      "versionId": "01a2ad21-1ddd-72b7-b754-46742ac5666c",
+      "published": true
+    },
+    {
+      "course": "数据结构",
+      "title": "树结构与查找",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-1f23-7a6a-827f-797fcb8c6813",
+      "versionId": "01a2ad21-1f23-73c9-83a9-81494a77d5be",
+      "published": true
+    },
+    {
+      "course": "数据结构",
+      "title": "图的遍历与路径",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2082-71c4-8213-e1d0302e29b5",
+      "versionId": "01a2ad21-2082-7cb5-986b-c03307fce7f9",
+      "published": true
+    },
+    {
+      "course": "数据结构",
+      "title": "图算法补充讲义",
+      "kb": "考核与复习",
+      "draft": true,
+      "materialId": "01a2ad21-220e-747b-b02c-c774da097614",
+      "versionId": "01a2ad21-220e-7796-bcfc-f25a9e5676d7",
+      "published": false
+    },
+    {
+      "course": "操作系统",
+      "title": "进程与线程",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-23a1-75a6-9bbb-cb64d3fafe09",
+      "versionId": "01a2ad21-23a1-7dd5-b2f9-08f6dfb7fba3",
+      "published": true
+    },
+    {
+      "course": "操作系统",
+      "title": "处理机调度与同步",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-24ed-7364-a9a4-e0edd3e69cc7",
+      "versionId": "01a2ad21-24ed-7321-a4bb-6779b085d999",
+      "published": true
+    },
+    {
+      "course": "操作系统",
+      "title": "死锁与资源分配",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2525-7c7f-a736-fccce19a34ad",
+      "versionId": "01a2ad21-2525-7c32-b42d-406f66fec6c8",
+      "published": true
+    },
+    {
+      "course": "操作系统",
+      "title": "虚拟内存与文件管理",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-266f-72bc-9f76-3bb3bd4a51d4",
+      "versionId": "01a2ad21-266f-7d8a-9b0c-fde840316486",
+      "published": true
+    },
+    {
+      "course": "计算机网络",
+      "title": "传输层与连接管理",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-27fb-7670-80b0-756083f53fe3",
+      "versionId": "01a2ad21-27fb-76b0-8411-a24691ca6b72",
+      "published": true
+    },
+    {
+      "course": "计算机网络",
+      "title": "可靠传输与拥塞控制",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2944-778f-aa84-30b158fd9b75",
+      "versionId": "01a2ad21-2944-7a19-9351-1d564b41498e",
+      "published": true
+    },
+    {
+      "course": "计算机网络",
+      "title": "网络分层与寻址",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-299b-7d1d-a0b7-cb7884cbbb0f",
+      "versionId": "01a2ad21-299b-782d-86bd-d57df3974322",
+      "published": true
+    },
+    {
+      "course": "计算机网络",
+      "title": "应用层协议",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2ace-7f6c-a9b9-c3f1c57aea24",
+      "versionId": "01a2ad21-2ace-729f-819d-9d816d9e8718",
+      "published": true
+    },
+    {
+      "course": "计算机网络",
+      "title": "网络课程学习指南",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2c13-77f1-8688-148c94fac535",
+      "versionId": "01a2ad21-2c13-7e60-8528-8bccfbee1105",
+      "published": true
+    },
+    {
+      "course": "数据库原理",
+      "title": "关系模型与规范化",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2c7d-73f0-bfc2-37b1b783052a",
+      "versionId": "01a2ad21-2c7d-7c1f-8d39-6aaec9c145ee",
+      "published": true
+    },
+    {
+      "course": "数据库原理",
+      "title": "SQL 查询与连接",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2cb1-7b96-a88f-2ff964e97afb",
+      "versionId": "01a2ad21-2cb1-79bf-908d-adb2ee4909c1",
+      "published": true
+    },
+    {
+      "course": "数据库原理",
+      "title": "索引结构与查询代价",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2df0-7098-bc66-53b6fce252e4",
+      "versionId": "01a2ad21-2df0-750c-b37d-5697ccd07c0a",
+      "published": true
+    },
+    {
+      "course": "数据库原理",
+      "title": "事务与并发控制",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-2e2f-780b-81ff-b75805179d0c",
+      "versionId": "01a2ad21-2e2f-70ab-a841-4632d8d8b1ad",
+      "published": true
+    },
+    {
+      "course": "数据库原理",
+      "title": "课程考核办法",
+      "kb": "考核与复习",
+      "draft": false,
+      "materialId": "01a2ad21-2eaf-7d7b-905b-e9ca1855354e",
+      "versionId": "01a2ad21-2eaf-7697-99f1-0f0306347ba4",
+      "published": true
+    },
+    {
+      "course": "数据库原理",
+      "title": "期末复习清单",
+      "kb": "考核与复习",
+      "draft": false,
+      "materialId": "01a2ad21-2f0d-7ba4-bcd6-f835a17db562",
+      "versionId": "01a2ad21-2f0d-748e-a711-83187d3bbce0",
+      "published": true
+    },
+    {
+      "course": "软件工程",
+      "title": "需求分析与建模",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-3095-7677-a34a-c1910fac4891",
+      "versionId": "01a2ad21-3095-7136-bcdb-004b965cd5e3",
+      "published": true
+    },
+    {
+      "course": "软件工程",
+      "title": "架构设计与模块边界",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-30ee-7b05-a43b-61dea10ce902",
+      "versionId": "01a2ad21-30ee-7c74-942a-538047d251c5",
+      "published": true
+    },
+    {
+      "course": "软件工程",
+      "title": "软件测试方法",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-3234-766d-bd73-7ef3940a7168",
+      "versionId": "01a2ad21-3234-774f-8238-fa6abefdcad8",
+      "published": true
+    },
+    {
+      "course": "软件工程",
+      "title": "开发过程与交付",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-3279-778c-8d07-f0b9260c96ce",
+      "versionId": "01a2ad21-3279-7086-b854-58f38953187e",
+      "published": true
+    },
+    {
+      "course": "软件工程",
+      "title": "课程考核办法（2025 秋季）",
+      "kb": "考核与复习",
+      "draft": false,
+      "materialId": "01a2ad21-32c6-7c51-84fd-5eee5afdbad2",
+      "versionId": "01a2ad21-32c6-7e85-8309-69fb7b6ea416",
+      "published": true
+    },
+    {
+      "course": "软件工程",
+      "title": "实验教学补充说明",
+      "kb": "考核与复习",
+      "draft": false,
+      "materialId": "01a2ad21-3310-7403-ac6a-4a3415ccc066",
+      "versionId": "01a2ad21-3310-76e6-a0ce-5711a2aca68f",
+      "published": true
+    },
+    {
+      "course": "高等数学",
+      "title": "函数极限与连续性",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-33a3-7f81-8983-d7ae931a7700",
+      "versionId": "01a2ad21-33a3-7e8d-9f6b-cfdf898ee7ab",
+      "published": true
+    },
+    {
+      "course": "高等数学",
+      "title": "导数与微分",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-33e1-75ef-ada8-213225526f33",
+      "versionId": "01a2ad21-33e1-7df6-b8e3-d95586138aed",
+      "published": true
+    },
+    {
+      "course": "高等数学",
+      "title": "导数的应用",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-341a-760e-b897-fe9155dfe012",
+      "versionId": "01a2ad21-341a-73b6-8e0d-6e83a7bec118",
+      "published": true
+    },
+    {
+      "course": "高等数学",
+      "title": "一元函数积分",
+      "kb": "课程讲义",
+      "draft": false,
+      "materialId": "01a2ad21-3458-7994-bbb4-3cce476b0e09",
+      "versionId": "01a2ad21-3458-7e58-94b2-f0d01a1c7586",
+      "published": true
+    },
+    {
+      "course": "人工智能导论",
+      "title": "人工智能导论",
+      "kb": "课程导论",
+      "draft": false,
+      "materialId": "01a2ad21-35e3-7236-8786-d3ecbc314dde",
+      "versionId": "01a2ad21-35e3-776d-aebb-826e83097e9f",
+      "published": true
+    },
+    {
+      "course": "人工智能导论",
+      "title": "机器学习基础",
+      "kb": "课程导论",
+      "draft": false,
+      "materialId": "01a2ad21-3634-7096-b590-7bc4f80038b6",
+      "versionId": "01a2ad21-3634-7ce1-9148-43c3498228a5",
+      "published": true
+    }
+  ],
+  "qaSessions": [
+    {
+      "label": "网络-有据回答",
+      "course": "计算机网络",
+      "courseId": "01a2ad21-27c4-7d6a-b10b-bf7edbcfe885",
+      "sessionId": "01a2ad21-374e-78bb-bfcb-b03024fd23c1",
+      "turnId": "01a2ad21-375c-7023-b5ba-35b296ddfd4a",
+      "attemptId": "01a2ad21-375c-7a9c-b025-2a198be3441c",
+      "question": "TCP 为什么需要三次握手？",
+      "status": "COMPLETED",
+      "resultType": "GROUNDED",
+      "visibility": "VISIBLE",
+      "citations": [
+        {
+          "refNo": 1,
+          "title": "传输层与连接管理",
+          "versionNo": 1,
+          "locatorLabel": "第 7–9 行",
+          "versionRelation": "CURRENT"
+        },
+        {
+          "refNo": 2,
+          "title": "传输层与连接管理",
+          "versionNo": 1,
+          "locatorLabel": "第 11–13 行",
+          "versionRelation": "CURRENT"
+        }
+      ],
+      "expected": "GROUNDED"
+    },
+    {
+      "label": "数据库-计算题",
+      "course": "数据库原理",
+      "courseId": "01a2ad21-2c4f-7210-99c0-407383c90c4b",
+      "sessionId": "01a2ad21-393b-78eb-8f62-9d5743706a8e",
+      "turnId": "01a2ad21-3940-73ad-a62c-1db99676ba7a",
+      "attemptId": "01a2ad21-3940-72de-a7af-d13995c0b556",
+      "question": "实验 85 分、作业 90 分、期末 88 分，总评是多少？",
+      "status": "COMPLETED",
+      "resultType": "GROUNDED",
+      "visibility": "VISIBLE",
+      "citations": [
+        {
+          "refNo": 1,
+          "title": "课程考核办法",
+          "versionNo": 1,
+          "locatorLabel": "第 7–9 行",
+          "versionRelation": "CURRENT"
+        },
+        {
+          "refNo": 2,
+          "title": "课程考核办法",
+          "versionNo": 1,
+          "locatorLabel": "第 3–5 行",
+          "versionRelation": "CURRENT"
+        }
+      ],
+      "expected": "GROUNDED"
+    },
+    {
+      "label": "数据库-需澄清",
+      "course": "数据库原理",
+      "courseId": "01a2ad21-2c4f-7210-99c0-407383c90c4b",
+      "sessionId": "01a2ad21-3b25-79d7-b0a0-76b0e9ed88a5",
+      "turnId": "01a2ad21-3b2e-71a6-a6fc-9ce16ec92732",
+      "attemptId": "01a2ad21-3b2e-7d83-bbdd-aefda1437bc8",
+      "question": "我的总评是多少？",
+      "status": "COMPLETED",
+      "resultType": "NEEDS_CLARIFICATION",
+      "visibility": "VISIBLE",
+      "citations": [],
+      "expected": "NEEDS_CLARIFICATION"
+    },
+    {
+      "label": "软工-来源冲突",
+      "course": "软件工程",
+      "courseId": "01a2ad21-3056-775c-a618-73717a8f64d1",
+      "sessionId": "01a2ad21-3c28-7b7f-ac7c-438df416b93e",
+      "turnId": "01a2ad21-3c2e-749c-a6cd-00bb4a76f2db",
+      "attemptId": "01a2ad21-3c2e-7b81-bcac-1e7cb3acb0dd",
+      "question": "软件工程课程的总评成绩怎么计算？",
+      "status": "COMPLETED",
+      "resultType": "CONFLICTING_SOURCES",
+      "visibility": "VISIBLE",
+      "citations": [
+        {
+          "refNo": 1,
+          "title": "课程考核办法（2025 秋季）",
+          "versionNo": 1,
+          "locatorLabel": "第 3–5 行",
+          "versionRelation": "CURRENT"
+        },
+        {
+          "refNo": 2,
+          "title": "实验教学补充说明",
+          "versionNo": 1,
+          "locatorLabel": "第 3–5 行",
+          "versionRelation": "CURRENT"
+        }
+      ],
+      "expected": "CONFLICTING_SOURCES"
+    },
+    {
+      "label": "数据库-部分有据",
+      "course": "数据库原理",
+      "courseId": "01a2ad21-2c4f-7210-99c0-407383c90c4b",
+      "sessionId": "01a2ad21-3e18-7850-9048-8b4a5d5290c2",
+      "turnId": "01a2ad21-3e1f-7a55-a1c0-fd968f7f2668",
+      "attemptId": "01a2ad21-3e1f-77bc-99c3-25d47ee6600c",
+      "question": "事务的 ACID 特性和 CAP 定理分别是什么？",
+      "status": "COMPLETED",
+      "resultType": "PARTIALLY_GROUNDED",
+      "visibility": "VISIBLE",
+      "citations": [
+        {
+          "refNo": 1,
+          "title": "期末复习清单",
+          "versionNo": 1,
+          "locatorLabel": "第 11–13 行",
+          "versionRelation": "CURRENT"
+        },
+        {
+          "refNo": 2,
+          "title": "事务与并发控制",
+          "versionNo": 1,
+          "locatorLabel": "第 3–5 行",
+          "versionRelation": "CURRENT"
+        }
+      ],
+      "expected": "PARTIALLY_GROUNDED"
+    },
+    {
+      "label": "网络-证据不足",
+      "course": "计算机网络",
+      "courseId": "01a2ad21-27c4-7d6a-b10b-bf7edbcfe885",
+      "sessionId": "01a2ad21-4005-7175-82ae-e811264d9900",
+      "turnId": "01a2ad21-400d-7ea4-b064-cad644229de0",
+      "attemptId": "01a2ad21-400d-7cdc-a2fe-11e9e54f0c03",
+      "question": "火星上有什么水果？",
+      "status": "COMPLETED",
+      "resultType": "INSUFFICIENT_EVIDENCE",
+      "visibility": "VISIBLE",
+      "citations": [],
+      "expected": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "label": "数据结构-有据回答",
+      "course": "数据结构",
+      "courseId": "01a2ad21-1c24-7e8f-a1f7-dd1d352bdfd1",
+      "sessionId": "01a2ad21-40fe-7190-8435-04fb857093a4",
+      "turnId": "01a2ad21-4105-7eba-bba4-d8f3c5f2a851",
+      "attemptId": "01a2ad21-4105-7068-af85-20da1a8fe192",
+      "question": "快速排序的时间复杂度是多少？",
+      "status": "COMPLETED",
+      "resultType": "GROUNDED",
+      "visibility": "VISIBLE",
+      "citations": [
+        {
+          "refNo": 1,
+          "title": "排序算法与复杂度",
+          "versionNo": 1,
+          "locatorLabel": "第 3–5 行",
+          "versionRelation": "CURRENT"
+        },
+        {
+          "refNo": 2,
+          "title": "排序算法与复杂度",
+          "versionNo": 1,
+          "locatorLabel": "第 15–17 行",
+          "versionRelation": "CURRENT"
+        },
+        {
+          "refNo": 3,
+          "title": "排序算法与复杂度",
+          "versionNo": 1,
+          "locatorLabel": "第 11–13 行",
+          "versionRelation": "CURRENT"
+        },
+        {
+          "refNo": 4,
+          "title": "排序算法与复杂度",
+          "versionNo": 1,
+          "locatorLabel": "第 7–9 行",
+          "versionRelation": "CURRENT"
+        }
+      ],
+      "expected": "GROUNDED"
+    }
+  ],
+  "failures": []
+}
