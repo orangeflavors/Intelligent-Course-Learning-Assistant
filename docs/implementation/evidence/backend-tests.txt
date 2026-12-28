@@ -1,0 +1,29 @@
+ICLA 后端测试摘要（surefire-reports）
+命令：mvn -q test（H2 内存库；独立演示数据）
+测试类：25；测试方法：189；失败：0；错误：0；跳过：0
+
+  5  cn.icla.admin.AdminControllerContractTest
+  6  cn.icla.admin.AdminCourseServiceTest
+  5  cn.icla.admin.AdminIdempotencyHttpTest
+  4  cn.icla.admin.AdminPasswordsTest
+  5  cn.icla.admin.AdminTaskHealthServiceTest
+  9  cn.icla.admin.AdminUserServiceTest
+ 10  cn.icla.admin.AdminValidationTest
+ 13  cn.icla.auth.AuthFlowIntegrationTest
+  4  cn.icla.auth.AuthServiceUnitTest
+  3  cn.icla.content.ContentFlowIntegrationTest
+ 11  cn.icla.content.ParserUnitTest
+  4  cn.icla.content.PreviewEtagTest
+  6  cn.icla.course.CourseApiIntegrationTest
+  4  cn.icla.course.InviteCodesTest
+  6  cn.icla.qa.QaCursorAndSseTest
+  8  cn.icla.qa.QaServiceIntegrationTest
+ 15  cn.icla.qa.StudyEngineTest
+  5  cn.icla.search.ChunkLocatorsTest
+  7  cn.icla.search.EmbeddingServiceTest
+  9  cn.icla.search.HybridRankerTest
+  6  cn.icla.search.RetrievalServiceQaTest
+ 15  cn.icla.search.SearchApiIntegrationTest
+ 12  cn.icla.search.SearchRequestParserTest
+  9  cn.icla.search.SnippetBuilderTest
+  8  cn.icla.search.TextAnalyzerTest
