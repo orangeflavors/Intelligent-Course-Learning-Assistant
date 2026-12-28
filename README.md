@@ -18,6 +18,8 @@
 
 双击根目录的 **`启动知课.cmd`**，保持终端窗口开启；打开 <http://127.0.0.1:8090/>。按 `Ctrl+C` 停止。
 
+> `启动知课.cmd` 以 **GBK（ANSI）+ CRLF** 保存并显式 `chcp 936`，以兼容 Windows cmd.exe 对中文批处理的解析；编辑时请保持该编码与换行，不要另存为 UTF-8/LF，否则会出现“'xxx' is not recognized”之类的逐行误解析。
+
 ### macOS / Linux
 
 ```sh
@@ -32,6 +34,8 @@ java -jar release/icla.jar
 ```
 
 默认监听 `127.0.0.1:8090`，数据保存在当前工作目录的 `./data/`。首次启动时 Flyway 会执行 `V1 schema → V2 reference data → V3 demo seed`，随后即可登录。**没有沿用 8080 默认端口**（常见的本地服务/MySQL 管理端可能占用）；若 8090 也被占用，可切换端口：`ICLA_PORT=8091 java -jar release/icla.jar`。
+
+需要改代码、单独调试或用前端热更新时，不必使用启动脚本，见第 6 节「开发模式：分别启动后端与前端」。
 
 | 演示账号 | 密码 | 角色 | 可体验内容 |
 | --- | --- | --- | --- |
@@ -158,6 +162,49 @@ docs/       正式需求/设计/接口文档 + implementation/ 实现说明与�
 ---
 
 ## 6. 构建、测试与演示数据
+
+### 开发模式：分别启动后端与前端（不使用启动脚本）
+
+普通运行/演示直接用上面的 `启动知课.cmd`、`start.sh` 或 JAR 即可。要改代码、调试接口或使用前端热更新时，开两个终端分别启动，且都在**仓库根目录**开始。
+
+**准备**：JDK 21+、Maven 3.9+、Node.js 22.12+（推荐 24）与 npm；首次运行需联网下载依赖（前端执行 `npm ci`，后端由 Maven 自动下载）。不需要先手工建库，首次启动仍会自动载入 V3 演示数据。
+
+#### 终端 1：后端（Spring Boot，默认端口 8090）
+
+PowerShell：
+
+```powershell
+# 在仓库根目录执行
+$env:ICLA_DATA_DIR = (Join-Path (Get-Location) 'data')
+mvn -f backend/pom.xml spring-boot:run
+```
+
+bash / zsh：
+
+```sh
+# 在仓库根目录执行
+ICLA_DATA_DIR="$PWD/data" mvn -f backend/pom.xml spring-boot:run
+```
+
+- 看到 `Tomcat started on port 8090` 即启动成功；API 根地址为 `http://127.0.0.1:8090/api/v1`。**做前端开发时不要在浏览器打开 8090**，前端地址是下面的 5173。
+- 上面把 `ICLA_DATA_DIR` 显式指向仓库根目录的 `data/`，与 `启动知课.cmd` / `start.sh` 共用同一份 H2 数据。**不设置该变量也可以**，但 `mvn` 的进程工作目录是 `backend/`，会另建一份 `backend/data/`（不会自动使用根目录的 `data/`）。
+- 不需要先执行 `npm run build`：没有 `frontend/dist` 时 Maven 会跳过前端静态资源，前端由 Vite 直接提供。
+- 后端代码改动后一般需重启此终端（`spring-boot:run` 不自动热重载）。
+- 若 `mvn` 不在 PATH，把命令中的 `mvn` 换成 Maven 的 `mvn.cmd` / `mvn` 完整路径（与构建脚本 `-Maven` / `MAVEN` 参数一致）。
+- 默认端口 8090；要用其他端口可设 `ICLA_PORT`（PowerShell：`$env:ICLA_PORT='8091'`；bash：`ICLA_PORT=8091`）。Vite 代理默认指向 8090，换端口时需同步修改 `frontend/vite.config.ts` 的 `proxy.target` 并重启 Vite。
+
+#### 终端 2：前端（Vite 开发服务器，默认端口 5173）
+
+```sh
+cd frontend
+npm ci          # 首次安装，或 package-lock.json 变化后；后续可直接 npm run dev
+npm run dev
+```
+
+看到 `Local: http://127.0.0.1:5173/` 后，用浏览器打开 **http://127.0.0.1:5173/**。Vite 已将 `/api` 代理到 `http://127.0.0.1:8090`（见 `frontend/vite.config.ts`），修改 `frontend/src` 会即时热更新。演示账号（`student` / `teacher` / `admin` 等，密码 `Study123!`）和演示邀请码与成品一致。
+
+- 两个终端都要保持运行；分别按 `Ctrl+C` 停止。
+- 如果只想调前端、暂不改后端：终端 1 也可以在仓库根目录直接运行 `java -jar release/icla.jar`（同样监听 8090 并使用根目录 `data/`），再按上面启动 Vite。但这种用法不会加载后端源码改动。
 
 ### 构建
 
